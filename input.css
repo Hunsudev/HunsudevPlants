@@ -3,9 +3,9 @@
 @tailwind components;
 @tailwind utilities;
 
-html {
+/* html {
   @apply overflow-x-hiddden scroll-smooth;
-}
+} */
 
 body {
   @apply bg-green-950 text-white font-Jost tracking-wider;
@@ -30,6 +30,11 @@ h3 {
 }
 
 .nav-link:hover{
+  @apply text-yellow-500;
+}
+
+/* ------ Active ------- */
+.active {
   @apply text-yellow-500;
 }
 
